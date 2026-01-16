@@ -1,0 +1,78 @@
+header {
+    background-color: #240750;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: "futura", sans-serif;
+}
+
+.navigate {
+    text-align: right;
+    font-family: "futura",sans-serif;
+}
+
+.navigate ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.navigate ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navigate ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: "futura", sans-serif;
+    font-size: 16px;
+}
+
+.navigate ul li a:hover {
+    text-decoration: underline;
+}
+
+body {
+    font-family: "Futura";
+    background-color: #f8f8ee;
+}
+
+.content {
+    margin: 20px auto;
+    width: 60%;
+    padding: 20px;
+    font-family: sans-serif, "Futura";
+    text-align: left;
+    font-family: "Futura";
+}
+
+.content p{
+    font-size: 20px;
+}
+
+.content b {
+    font-size: 23px;
+}
+
+.qris {
+    margin: 20px auto;
+    width: 60%;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.qris-image {
+    width: 200px; 
+    height: 200px;
+    margin-top: -25px;
+}
+
+footer {
+    text-align: left;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    background-color: #240750;
+}

@@ -1,0 +1,67 @@
+/* General Styles */
+body {
+  background-color: #f8f8ee;
+}
+
+/* Navbar Customization */
+.navbar-brand {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+  font-size: 18px;
+  margin-right: 20px;
+  font-weight : bold;
+}
+
+.navbar-nav .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Button Styling */
+#pesan {
+  background-color: #240750;
+  color: #f8f8ee;
+  font-family: "Futura", sans-serif;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+#pesan:hover {
+  background-color: #3c0b9d;
+}
+
+/* Footer Styling */
+footer {
+  clear: both;
+  text-align: center;
+  padding: 10px;
+  background-color: #240750;
+  color: white;
+  position: relative;
+  width: 100%;
+  bottom: 0;
+}
+
+button{
+  background-color: #240750;
+  color: #f8f8ee;
+  font-family: "Futura", sans-serif;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+
+    body, html {
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar {
+        margin-bottom: 0;
+    }

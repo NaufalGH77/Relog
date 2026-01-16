@@ -1,0 +1,48 @@
+header {
+    background-color: #240750;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: "Futura";
+    font-weight: bold;
+}
+.navigate {
+    text-align: right;
+    font-family: "Futura";
+}
+.navigate ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.navigate ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+.navigate ul li a {
+    color: white;
+    text-decoration: none;
+    font-family: "Futura", sans-serif;
+    font-size: 16px;
+}
+.navigate ul li a:hover {
+    text-decoration: underline;
+}
+body {
+    font-family: "Futura", sans-serif;
+    color:#240750;
+    text-align: center;
+}
+thead {
+    text-align: center;
+}
+footer {
+    clear: both;
+    text-align: center;
+    padding: 10px;
+    background-color: #240750;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}

@@ -1,0 +1,45 @@
+/* General Styles */
+body {
+    background-color: #f8f8ee;
+}
+
+/* Navbar Customization */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    margin-right: 20px;
+}
+
+.navbar-nav .nav-link:hover {
+    text-decoration: underline;
+}
+
+/* Services Section Card Styling */
+.card {
+    border: none;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card-title {
+    color: #240750;
+}
+
+/* Footer Styling */
+footer {
+    clear: both;
+  text-align: center;
+  padding: 10px;
+  background-color: #240750;
+  color: white;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
