@@ -63,7 +63,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark">
         <div class="container">
             <a class="navbar-brand" href="adminproduk.php">
-                <img src="Logo4.png" width="150" alt="ReLog Logo">
+                <img src="gambar/Logo4.png" width="150" alt="ReLog Logo">
             </a>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ml-auto">
@@ -149,7 +149,7 @@
                     <td>${product.harga_barang_rental}</td>
                     <td>${product.kondisi}</td>
                     <td>${product.jumlah_barang}</td>
-                    <td><img src="${product.gambar_barang}" alt="${product.nama_barang}" width="50"></td>
+                    <td><img src="gambar/produk/${product.gambar_barang}" alt="${product.nama_barang}" width="50"></td>
                     <td class="actions">
                         <button class="edit btn btn-warning" onclick="editProduct(${product.id_barang})">Edit</button>
                         <button class="delete btn btn-danger" onclick="deleteProduct(${product.id_barang})">Hapus</button>

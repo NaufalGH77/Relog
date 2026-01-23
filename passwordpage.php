@@ -140,7 +140,7 @@ try {
 <body>
 
 <header>
-    <a href="homepage.php"><img src="Logo4.png" alt="Logo ReLog"></a>
+    <a href="homepage.php"><img src="gambar/Logo4.png" alt="Logo ReLog"></a>
     <h1>Password Settings</h1>
     <ul class="navbar">
         <li><a href="homepage.php">Home</a></li>

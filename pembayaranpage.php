@@ -39,7 +39,7 @@
     <header class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
         <div class="container-fluid">
             <a class="navbar-brand" href="homepage.php">
-                <img src="Logo4.png" alt="Logo" width="150">
+                <img src="gambar/Logo4.png" alt="Logo" width="150">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
@@ -170,7 +170,7 @@
                 </div>
                 <div class="modal-body text-center">
                     <p>Silakan scan QR di bawah ini untuk melakukan pembayaran:</p>
-                    <img src="Qris.jpeg.jpg" alt="QR Code" class="img-fluid">
+                    <img src="gambar/Qris.jpeg.jpg" alt="QR Code" class="img-fluid">
                 </div>
             </div>
         </div>

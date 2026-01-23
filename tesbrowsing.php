@@ -15,7 +15,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
         <div class="container">
             <a class="nav-link" href="homepage.php">
-                <img src="Logo4.png" width="150" alt="ReLog Logo">
+                <img src="gambar/Logo4.png" width="150" alt="ReLog Logo">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -96,12 +96,12 @@
         }
 
         const items = [
-            { name: "Forklift", img: "forklift.png", description: "Forklift digunakan untuk mengangkat dan memindahkan barang berat." },
-            { name: "Troli Barang", img: "Troli Barang.png", description: "Troli barang digunakan untuk membawa barang ringan." },
-            { name: "Konveyor", img: "konveyor.png", description: "Konveyor digunakan untuk memindahkan barang di jalur produksi." },
-            { name: "Box Kontainer Plastik", img: "boxplastik.jpeg", description: "Box plastik untuk menyimpan barang." },
-            { name: "Kardus", img: "kardus.jpeg", description: "Kardus digunakan untuk mengemas barang." },
-            { name: "Box Kontainer Kayu", img: "boxkayu.png", description: "Box kayu untuk menyimpan barang berat." }
+            { name: "Forklift", img: "gambar/forklift.png", description: "Forklift digunakan untuk mengangkat dan memindahkan barang berat." },
+            { name: "Troli Barang", img: "gambar/Troli Barang.png", description: "Troli barang digunakan untuk membawa barang ringan." },
+            { name: "Konveyor", img: "gambar/konveyor.png", description: "Konveyor digunakan untuk memindahkan barang di jalur produksi." },
+            { name: "Box Kontainer Plastik", img: "gambar/boxplastik.jpeg", description: "Box plastik untuk menyimpan barang." },
+            { name: "Kardus", img: "gambar/kardus.jpeg", description: "Kardus digunakan untuk mengemas barang." },
+            { name: "Box Kontainer Kayu", img: "gambar/boxkayu.png", description: "Box kayu untuk menyimpan barang berat." }
         ];
         const resultsList = document.getElementById('resultsList');
 

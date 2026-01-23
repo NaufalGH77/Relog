@@ -54,7 +54,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <body>
     <header>
         <a class="nav-link" href="homepage.php">
-            <img src="Logo4.png" width="190" class="img-fluid">
+            <img src="gambar/Logo4.png" width="190" class="img-fluid">
         </a>
     </header>
     <div class="container mt-5">

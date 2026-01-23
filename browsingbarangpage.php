@@ -76,7 +76,7 @@ body, html {
     <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
         <div class="container">
             <a class="nav-link" href="homepage.php">
-                <img src="Logo4.png" width="150" alt="ReLog Logo">
+                <img src="gambar/Logo4.png" width="150" alt="ReLog Logo">
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                 aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -144,7 +144,7 @@ body, html {
             card.classList.add('col-md-4');
             card.innerHTML = `
                 <div class="card shadow-sm">
-                    <img src="${product.gambar_barang}" class="card-img-top" alt="${product.nama_barang}">
+                    <img src="gambar/produk/${product.gambar_barang}" class="card-img-top" alt="${product.nama_barang}">
                     <div class="card-body">
                         <h5 class="card-title">${product.nama_barang}</h5>
                         <p class="card-text">${product.deskripsi_barang}</p>

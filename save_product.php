@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (!empty($_FILES['gambar_barang']['name'])) {
             $allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
             if (in_array($_FILES['gambar_barang']['type'], $allowedTypes)) {
-                $uploadDir = 'gambarproduk/';
+                $uploadDir = 'gambar/produk/';
                 $gambar_barang = $uploadDir . basename($_FILES['gambar_barang']['name']);
                 move_uploaded_file($_FILES['gambar_barang']['tmp_name'], $gambar_barang);
             } else {

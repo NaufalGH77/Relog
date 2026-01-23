@@ -37,7 +37,7 @@
         <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
             <div class="container">
                 <a class="navbar-brand" href="homepage.php">
-                    <img src="Logo4.png" width="150" alt="ReLog Logo">
+                    <img src="gambar/Logo4.png" width="150" alt="ReLog Logo">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -80,7 +80,7 @@
         <div class="row mt-4">
             <div class="col-md-6 mb-4">
                 <div class="card shadow-sm">
-                    <img src="forklift.png" class="card-img-top" alt="Forklift">
+                    <img src="gambar/forklift.png" class="card-img-top" alt="Forklift">
                     <div class="card-body">
                         <h4 class="card-title">Peralatan Gudang</h4>
                         <p class="card-text">Sewa berbagai macam peralatan gudang seperti forklift, pallet jack, dan lainnya.</p>
@@ -89,7 +89,7 @@
             </div>
             <div class="col-md-6 mb-4">
                 <div class="card shadow-sm">
-                    <img src="pickuptruck.png" class="card-img-top" alt="Pickup Truck">
+                    <img src="gambar/pickuptruck.png" class="card-img-top" alt="Pickup Truck">
                     <div class="card-body">
                         <h4 class="card-title">Transportasi Logistik</h4>
                         <p class="card-text">Kami menyediakan kendaraan angkut logistik yang siap membantu distribusi Anda.</p>

@@ -175,7 +175,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && !isset($_POST['logout'])) {
 
     <div class="content">
         <div class="profile-header text-center mb-4">
-            <img src="Blank Profile.jpeg" alt="Profile Picture">
+            <img src="gambar/Blank Profile.jpeg" alt="Profile Picture">
             <h2><?= htmlspecialchars($first_name); ?></h2>
         </div>
         <form method="POST" action="">

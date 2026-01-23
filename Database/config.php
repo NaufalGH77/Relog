@@ -3,7 +3,7 @@
 $host = 'localhost';
 $dbname = 'relog database';
 $username = 'root';
-$password = '';
+$password = 'YES';
 
 try {
     // Create a new PDO instance

@@ -52,7 +52,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
     <header>
-        <a class="nav-link" href="homepage.php"><img src="Logo4.png" width="190" class="img-fluid"></a>
+        <a class="nav-link" href="homepage.php"><img src="gambar/Logo4.png" width="190" class="img-fluid"></a>
     </header>
     <div class="container mt-5">
         <div class="row justify-content-center">

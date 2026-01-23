@@ -81,7 +81,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
         <div class="container">
             <a class="nav-link" href="homepage.php">
-                <img src="Logo4.png" alt="ReLog Logo" width="150">\
+                <img src="gambar/Logo4.png" alt="ReLog Logo" width="150">\
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
