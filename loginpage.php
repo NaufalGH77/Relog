@@ -48,16 +48,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"> 
-    <link rel="stylesheet" href="headernfooter2.css">   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="components/navbar.css">
+    <link rel="stylesheet" href="headernfooter2.css">
     <title>Login Page</title>
 </head>
 <body>
     <header>
-        <a class="nav-link" href="homepage.php">
-            <img src="gambar/Logo4.png" width="190" class="img-fluid">
-        </a>
-    </header>
+        <?php include 'components/navbar_user.php'; ?>
     <div class="container mt-5">
         <div class="row justify-content-center">
             <div class="col-md-6">

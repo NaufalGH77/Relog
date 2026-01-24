@@ -3,6 +3,7 @@
 <head>
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="components/navbar.css">
     <link rel="stylesheet" href="headernfooter1.css">
     <!-- Custom CSS (jika diperlukan) -->
     <style>
@@ -78,38 +79,7 @@
 
 <body>
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
-        <div class="container">
-            <a class="nav-link" href="homepage.php">
-                <img src="gambar/Logo4.png" alt="ReLog Logo" width="150">\
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="homepage.php">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="browsingbarangpage.php">Product</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="aboutuspage.php">About Us</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="loginpage.php">Sign In</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="historypage.php">History</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="profilepage.php">Profile</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <?php include 'components/navbar_user.php'; ?>
 
     <!-- Main Content -->
     <div class="container mt-5">

@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="components/navbar.css">
     <style>
         .card {
             cursor: pointer;
@@ -36,26 +37,8 @@
 </head>
 
 <body>
-    <header class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="homepage.php">
-                <img src="gambar/Logo4.png" alt="Logo" width="150">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="homepage.php">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="browsingbarangpage.php">Product</a></li>
-                    <li class="nav-item"><a class="nav-link" href="aboutuspage.php">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="loginpage.php">Sign In</a></li>
-                    <li class="nav-item"><a class="nav-link" href="historypage.php">History</a></li>
-                    <li class="nav-item"><a class="nav-link" href="profilepage.php">Profile</a></li>
-                </ul>
-            </div>
-        </div>
-    </header>
+    <header>
+        <?php include 'components/navbar_user.php'; ?>
 
     <div class="container mt-5">
         <h2 class="text-center mb-4">Pembayaran</h2>

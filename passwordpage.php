@@ -67,6 +67,7 @@ try {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Password Settings</title>
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="components/navbar.css">
     <style>
         body {
             font-family: "Futura", sans-serif;
@@ -140,17 +141,7 @@ try {
 <body>
 
 <header>
-    <a href="homepage.php"><img src="gambar/Logo4.png" alt="Logo ReLog"></a>
-    <h1>Password Settings</h1>
-    <ul class="navbar">
-        <li><a href="homepage.php">Home</a></li>
-        <li><a href="browsingbarangpage.php">Product</a></li>
-        <li><a href="aboutuspage.php">About Us</a></li>
-        <li><a href="loginpage.php">Sign In</a></li>
-        <li><a href="historypage.php">History</a></li>
-        <li><a href="profilepage.php">Profile</a></li>
-    </ul>
-</header>
+    <?php include 'components/navbar_user.php'; ?>
 
 <div class="container">
     <div class="sidebar">

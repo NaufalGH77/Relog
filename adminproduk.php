@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Produk Admin</title>
     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="components/navbar.css">
     <link rel="stylesheet" href="headernfooter3.css">
     <style>
         body {
@@ -60,26 +61,7 @@
 </head>
 <body>
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container">
-            <a class="navbar-brand" href="adminproduk.php">
-                <img src="gambar/Logo4.png" width="150" alt="ReLog Logo">
-            </a>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="adminproduk.php">Produk</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="adminkonfirm.php">Konfirmasi Pemesanan</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link logout" href="adminlogin.php">Logout</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <?php include 'components/navbar_admin.php'; ?>
 
     <div class="container">
         <header>

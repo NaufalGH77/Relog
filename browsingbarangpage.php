@@ -7,6 +7,7 @@
     <title>Browsing Barang - Cards</title>
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="components/navbar.css">
 </head>
 <style>
 body, html {
@@ -32,80 +33,119 @@ body, html {
             background-color: #240750;
         }
 
+        /* Card Improvements */
         .card {
-    height: 100%; 
-}
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            border: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 12px;
+            overflow: hidden;
+        }
 
-.card {
-    height: 100%; 
-}
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+        }
 
-.card-body {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 100%;
-}
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 100%;
+            padding: 20px;
+        }
 
-.card-img-top {
-    object-fit: contain;
-    height: 200px;
-    margin-top: 15px; 
-    margin-bottom: 15px; 
-    display: block; 
-    margin-left: auto;
-    margin-right: auto; 
-}
+        .card-img-top {
+            object-fit: contain;
+            height: 200px;
+            padding: 15px;
+            background-color: #f8f9fa;
+        }
 
-#productGrid .col-md-4 {
-    display: flex;
-    justify-content: space-between;
-}
+        .card-title {
+            font-weight: 600;
+            color: #240750;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
 
-#productGrid .card {
-    flex: 1; 
-    display: flex;
-    flex-direction: column;
-}
+        .card-text {
+            color: #666;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            flex-grow: 1;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+
+        .price-section {
+            margin: 15px 0;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            font-size: 0.95rem;
+        }
+
+        .price-item strong {
+            color: #240750;
+        }
+
+        .price-item .price {
+            color: #ff6b6b;
+            font-weight: 600;
+        }
+
+        .stock-info {
+            margin: 10px 0;
+            padding: 8px;
+            background-color: #f0f7ff;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: #0066cc;
+        }
+
+        .card-button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #240750;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            width: 100%;
+        }
+
+        .card-button:hover {
+            background-color: #1a0535;
+            color: #ffdb59;
+        }
+
+        #productGrid .col-md-4 {
+            display: flex;
+        }
+
+        #productGrid .card {
+            width: 100%;
+        }
+</style>
 
 
 </style>
 
 <body class="bg-light">
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #240750;">
-        <div class="container">
-            <a class="nav-link" href="homepage.php">
-                <img src="gambar/Logo4.png" width="150" alt="ReLog Logo">
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="homepage.php">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="browsingbarangpage.php">Product</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="aboutuspage.php">About Us</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="loginpage.php">Sign In</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="historypage.php">History</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="profilepage.php">Profile</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <?php include 'components/navbar_user.php'; ?>
 
   <!-- Browsing Barang Section -->
 <div class="container mt-5">
@@ -200,11 +240,29 @@ body, html {
                 <div class="card shadow-sm">
                     <img src="${imagePath}" class="card-img-top" alt="${product.nama_barang}" onerror="this.src='gambar/Logo4.png';">
                     <div class="card-body">
-                        <h5 class="card-title">${product.nama_barang}</h5>
-                        <p class="card-text">${product.deskripsi_barang}</p>
-                        <p><strong>Harga beli: </strong>Rp ${numberFormat.format(product.harga_barang_beli)}</p>
-                        <p><strong>Harga rental: </strong>Rp ${numberFormat.format(product.harga_barang_rental)}</p>
-                        <p><strong>Jumlah Tersedia: </strong>${product.jumlah_barang}</p>
+                        <div>
+                            <h5 class="card-title">${product.nama_barang}</h5>
+                            <p class="card-text">${product.deskripsi_barang}</p>
+                        </div>
+                        
+                        <div class="price-section">
+                            <div class="price-item">
+                                <strong>Beli:</strong>
+                                <span class="price">Rp ${numberFormat.format(product.harga_barang_beli)}</span>
+                            </div>
+                            <div class="price-item">
+                                <strong>Rental/hari:</strong>
+                                <span class="price">Rp ${numberFormat.format(product.harga_barang_rental)}</span>
+                            </div>
+                        </div>
+                        
+                        <div class="stock-info">
+                            📦 Tersedia: ${product.jumlah_barang} unit
+                        </div>
+                        
+                        <button class="card-button" onclick="window.location.href='pemesananpage.php';">
+                            🛒 Pesan Sekarang
+                        </button>
                     </div>
                 </div>
             `;
