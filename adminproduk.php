@@ -133,6 +133,51 @@
         const form = document.getElementById("productForm");
         const tableBody = document.getElementById("productTable");
 
+        // List of available images in gambar/produk folder
+        const availableImages = [
+            "17-o.jpg",
+            "Container Box.jpg",
+            "Conveyor Belt.jpg",
+            "Crane Portable.jpg",
+            "Forklift.jpg",
+            "Genset Portable.png",
+            "Green Modern Product Development Roadmap Presentation (1).png",
+            "Palet plastik.jpg",
+            "Pallet.jpg",
+            "Rak.jpg",
+            "Troli Barang.jpg",
+            "Troli Barang.png",
+            "Truk Box.jpg",
+            "Whatsapp icon.jpg",
+            "Wrap Plastic.jpg"
+        ];
+
+        // Function to find matching image based on product name
+        function findMatchingImage(productName) {
+            const productNameLower = productName.toLowerCase().trim();
+            
+            // Normalize product name by removing extra spaces
+            const normalizedProductName = productNameLower.replace(/\s+/g, ' ');
+            
+            // Try to find exact or partial match
+            for (let image of availableImages) {
+                const imageName = image.toLowerCase();
+                const imageNameWithoutExt = imageName.replace(/\.[^/.]+$/, '');
+                
+                // Check various matching strategies
+                if (imageNameWithoutExt === normalizedProductName || 
+                    imageName.includes(normalizedProductName) || 
+                    normalizedProductName.includes(imageNameWithoutExt) ||
+                    imageNameWithoutExt.includes(normalizedProductName.replace(/\s+/g, ''))) {
+                    console.log(`Matched: "${productName}" with image "${image}"`);
+                    return image;
+                }
+            }
+            
+            console.warn(`No matching image found for product: "${productName}"`);
+            return null;
+        }
+
         // Muat data barang dari database
         async function loadProducts() {
             const response = await fetch("get_products.php");
@@ -141,6 +186,10 @@
             tableBody.innerHTML = "";
             products.forEach(product => {
                 const row = document.createElement("tr");
+                // Find matching image based on product name
+                const matchedImage = findMatchingImage(product.nama_barang);
+                const imagePath = matchedImage ? `gambar/produk/${matchedImage}` : 'gambar/Logo4.png';
+                
                 row.innerHTML = `
                     <td>${product.id_barang}</td>
                     <td>${product.nama_barang}</td>
@@ -149,7 +198,7 @@
                     <td>${product.harga_barang_rental}</td>
                     <td>${product.kondisi}</td>
                     <td>${product.jumlah_barang}</td>
-                    <td><img src="gambar/produk/${product.gambar_barang}" alt="${product.nama_barang}" width="50"></td>
+                    <td><img src="${imagePath}" alt="${product.nama_barang}" width="50" onerror="this.src='gambar/Logo4.png'" style="object-fit: contain;"></td>
                     <td class="actions">
                         <button class="edit btn btn-warning" onclick="editProduct(${product.id_barang})">Edit</button>
                         <button class="delete btn btn-danger" onclick="deleteProduct(${product.id_barang})">Hapus</button>

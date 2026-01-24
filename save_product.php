@@ -24,10 +24,21 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
             if (in_array($_FILES['gambar_barang']['type'], $allowedTypes)) {
                 $uploadDir = 'gambar/produk/';
-                $gambar_barang = $uploadDir . basename($_FILES['gambar_barang']['name']);
-                move_uploaded_file($_FILES['gambar_barang']['tmp_name'], $gambar_barang);
+                // Create directory if it doesn't exist
+                if (!is_dir($uploadDir)) {
+                    mkdir($uploadDir, 0755, true);
+                }
+                
+                // Store only filename (without path) in database
+                $gambar_barang = basename($_FILES['gambar_barang']['name']);
+                $uploadPath = $uploadDir . $gambar_barang;
+                
+                if (!move_uploaded_file($_FILES['gambar_barang']['tmp_name'], $uploadPath)) {
+                    echo "Gagal mengupload gambar.";
+                    exit;
+                }
             } else {
-                echo "Format gambar tidak valid.";
+                echo "Format gambar tidak valid. Gunakan JPEG, PNG, atau GIF.";
                 exit;
             }
         }
@@ -58,6 +69,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             }
         } else {
             // Update produk jika id_barang tersedia
+            // Jika tidak ada gambar baru, gunakan gambar lama
+            if (empty($gambar_barang)) {
+                // Ambil gambar lama dari database
+                $stmtOld = $pdo->prepare("SELECT gambar_barang FROM produk_admin WHERE id_barang = :id_barang");
+                $stmtOld->bindParam(':id_barang', $id_barang);
+                $stmtOld->execute();
+                $oldProduct = $stmtOld->fetch(PDO::FETCH_ASSOC);
+                $gambar_barang = $oldProduct['gambar_barang'] ?? '';
+            }
+            
             $query = "
                 UPDATE produk_admin
                 SET nama_barang = :nama_barang, deskripsi_barang = :deskripsi_barang, harga_barang_beli = :harga_barang_beli, 

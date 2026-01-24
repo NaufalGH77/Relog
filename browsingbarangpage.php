@@ -128,6 +128,51 @@ body, html {
 </div>
 
 <script>
+    // List of available images in gambar/produk folder
+    const availableImages = [
+        "17-o.jpg",
+        "Container Box.jpg",
+        "Conveyor Belt.jpg",
+        "Crane Portable.jpg",
+        "Forklift.jpg",
+        "Genset Portable.png",
+        "Green Modern Product Development Roadmap Presentation (1).png",
+        "Palet plastik.jpg",
+        "Pallet.jpg",
+        "Rak.jpg",
+        "Troli Barang.jpg",
+        "Troli Barang.png",
+        "Truk Box.jpg",
+        "Whatsapp icon.jpg",
+        "Wrap Plastic.jpg"
+    ];
+
+    // Function to find matching image based on product name
+    function findMatchingImage(productName) {
+        const productNameLower = productName.toLowerCase().trim();
+        
+        // Normalize product name by removing extra spaces
+        const normalizedProductName = productNameLower.replace(/\s+/g, ' ');
+        
+        // Try to find exact or partial match
+        for (let image of availableImages) {
+            const imageName = image.toLowerCase();
+            const imageNameWithoutExt = imageName.replace(/\.[^/.]+$/, '');
+            
+            // Check various matching strategies
+            if (imageNameWithoutExt === normalizedProductName || 
+                imageName.includes(normalizedProductName) || 
+                normalizedProductName.includes(imageNameWithoutExt) ||
+                imageNameWithoutExt.includes(normalizedProductName.replace(/\s+/g, ''))) {
+                console.log(`Matched: "${productName}" with image "${image}"`);
+                return image;
+            }
+        }
+        
+        console.warn(`No matching image found for product: "${productName}"`);
+        return null;
+    }
+
     async function loadBarangData() {
     try {
         const response = await fetch('get_barang.php'); // Fetch product data
@@ -138,13 +183,22 @@ body, html {
         
         const numberFormat = new Intl.NumberFormat('id-ID'); // Indonesian number format
         
+        // Log all available images and products for debugging
+        console.log('Available images:', availableImages);
+        console.log('Products from database:', products.map(p => p.nama_barang));
+        
         products.forEach(product => {
             // Creating a card for each product
             const card = document.createElement('div');
             card.classList.add('col-md-4');
+            
+            // Find matching image based on product name
+            const matchedImage = findMatchingImage(product.nama_barang);
+            const imagePath = matchedImage ? `gambar/produk/${matchedImage}` : 'gambar/Logo4.png';
+            
             card.innerHTML = `
                 <div class="card shadow-sm">
-                    <img src="gambar/produk/${product.gambar_barang}" class="card-img-top" alt="${product.nama_barang}">
+                    <img src="${imagePath}" class="card-img-top" alt="${product.nama_barang}" onerror="this.src='gambar/Logo4.png';">
                     <div class="card-body">
                         <h5 class="card-title">${product.nama_barang}</h5>
                         <p class="card-text">${product.deskripsi_barang}</p>
